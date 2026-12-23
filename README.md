@@ -20,7 +20,7 @@ Modern React (Vite) rebuild of the Madhya Pradesh Road Development Corporation L
 ## Run
 
 ```bash
-cd mprdc-react
+cd mprdc
 npm install
 npm run dev        # http://localhost:5173
 npm run build      # production build
